@@ -4,25 +4,25 @@ cask "zotio" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}"], writable_paths: ["."]
   end
 
-  version "0.36.0"
+  version "0.37.0"
 
   on_macos do
     on_arm do
-      sha256 "a938e0d0356d5bc2bb229dae4f86f7a6daa39b2c8130f429fe84caadf92799f1"
+      sha256 "35196f0eb14779962048c93ad599fc85c8479e739c5410a4b37a92fde96cde35"
       url "https://github.com/OrgMentem/zotio/releases/download/v#{version}/zotio_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f0363397ac2e53b2b282118db2b78c3d607541dbf2bba9907e5239a6fdb2834b"
+      sha256 "a0b7c563d9929d65aff1c9b7824000199864faa9ec98d052bc8c63f7832705a9"
       url "https://github.com/OrgMentem/zotio/releases/download/v#{version}/zotio_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "09e633a97261a5e8e75350ae145fcbd928e9a0902015051227b3c1bac1f9d8dc"
+      sha256 "ee6f5ebd55a333b94628a4b2e59bad246575ce3e23df0248ec90c17807445ce6"
       url "https://github.com/OrgMentem/zotio/releases/download/v#{version}/zotio_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b0a5f9e49124f9714e247fda544dc574b9cc15ec26f28c2f8f43ef7f87ab3fb6"
+      sha256 "7b6ff21f6a522a7602abda190534335bd7a579d10b349dcebacbbbb0668d216a"
       url "https://github.com/OrgMentem/zotio/releases/download/v#{version}/zotio_#{version}_linux_amd64.tar.gz"
     end
   end
